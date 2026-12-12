@@ -1,0 +1,45 @@
+# Secrets and local environment
+.env
+.env.example
+.env.*.local
+
+
+# Python
+
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Node / Next.js
+
+
+**/node_modules/
+**/.next/
+**/out/
+
+# Test output
+
+coverage/
+playwright-report/
+test-results/
+
+# Runtime
+
+*.log
+logs/
+tmp/
+temp/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
